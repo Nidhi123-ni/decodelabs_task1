@@ -55,6 +55,11 @@ TechNova/
 - 📌 Footer
 
 ---
+## 🌐 Live Demo
+
+Visit the live website:
+
+ https://nidhi123-ni.github.io/Nidhi-kumari-Portfolio/
 
 
 ## 🌟 Future Improvements
