@@ -59,7 +59,7 @@ TechNova/
 
 Visit the live website:
 
- https://nidhi123-ni.github.io/Nidhi-kumari-Portfolio/
+  https://nidhi123-ni.github.io/decodelabs_task1/
 
 
 ## 🌟 Future Improvements
